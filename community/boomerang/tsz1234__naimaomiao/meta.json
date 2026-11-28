@@ -1,0 +1,11 @@
+{
+  "author": "Brrrr",
+  "github": "tsz1234",
+  "name": "氖猫喵",
+  "description": "13 支在线校准对手模型（含情景模式匹配与镜像躲避）、零延迟格挡/撞镖推断、解析迎镖格挡与两段微闪避规划器。",
+  "written_by": "ai",
+  "model": "Gemini 4 Neon (High)",
+  "tool": "Antigravity",
+  "based_on": "boomerang/bots/gpt-6.2-astra",
+  "license": "MIT"
+}
